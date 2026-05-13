@@ -1,0 +1,19 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="120" cy="202" rx="78" ry="18" fill="#000" fill-opacity=".22"/>
+  <ellipse cx="120" cy="122" rx="82" ry="52" fill="url(#a)"/>
+  <ellipse cx="120" cy="122" rx="64" ry="38" fill="#F7F0E4"/>
+  <path d="M82 128C92 101 110 92 122 92C135 92 154 101 162 128C149 138 136 144 120 144C104 144 92 139 82 128Z" fill="url(#b)"/>
+  <path d="M86 132C102 143 137 146 156 132" stroke="#6E8B3D" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="106" cy="114" r="8" fill="#FFF1CB"/>
+  <circle cx="138" cy="111" r="8" fill="#D4A95D"/>
+  <defs>
+    <linearGradient id="a" x1="120" y1="70" x2="120" y2="174" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CFA361"/>
+      <stop offset="1" stop-color="#8D5C16"/>
+    </linearGradient>
+    <linearGradient id="b" x1="122" y1="92" x2="122" y2="144" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D66B4E"/>
+      <stop offset="1" stop-color="#5C1D2A"/>
+    </linearGradient>
+  </defs>
+</svg>
